@@ -5,7 +5,820 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link href="/src/style.css" rel="stylesheet" />
   </head>
-  <body>
-    <div>Hello world</div>
+  <body class="bg-white text-gray-900">
+    <div class="bg-white">
+      <header
+        class="sticky top-0 z-50 backdrop-blur-md bg-white/80 border-b border-gray-200"
+      >
+        <nav
+          aria-label="Global"
+          class="flex items-center justify-between p-6 lg:px-8"
+        >
+          <div class="flex lg:flex-1">
+            <a href="#" class="-m-1.5 p-1.5">
+              <span class="sr-only">Greenwood Academy</span>
+              <img
+                src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=teal&shade=500"
+                alt=""
+                class="h-8 w-auto"
+              />
+            </a>
+          </div>
+          <div class="flex lg:hidden">
+            <button
+              type="button"
+              command="show-modal"
+              commandfor="mobile-menu"
+              class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-gray-700"
+            >
+              <span class="sr-only">Open main menu</span>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+                data-slot="icon"
+                aria-hidden="true"
+                class="size-6"
+              >
+                <path
+                  d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+          <div class="hidden lg:flex lg:gap-x-12">
+            <a href="#" class="text-sm/6 font-semibold text-gray-900">About</a>
+            <a href="#" class="text-sm/6 font-semibold text-gray-900"
+              >Admissions</a
+            >
+            <a href="#" class="text-sm/6 font-semibold text-gray-900"
+              >Programs</a
+            >
+            <a href="#" class="text-sm/6 font-semibold text-gray-900"
+              >Contact</a
+            >
+          </div>
+          <div class="hidden lg:flex lg:flex-1 lg:justify-end"></div>
+        </nav>
+        <el-dialog>
+          <dialog id="mobile-menu" class="backdrop:bg-transparent lg:hidden">
+            <div tabindex="0" class="fixed inset-0 focus:outline-none">
+              <el-dialog-panel
+                class="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white p-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10"
+              >
+                <div class="flex items-center justify-between">
+                  <a href="#" class="-m-1.5 p-1.5">
+                    <span class="sr-only">Greenwood Academy</span>
+                    <img
+                      src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=teal&shade=500"
+                      alt=""
+                      class="h-8 w-auto"
+                    />
+                  </a>
+                  <button
+                    type="button"
+                    command="close"
+                    commandfor="mobile-menu"
+                    class="-m-2.5 rounded-md p-2.5 text-gray-700"
+                  >
+                    <span class="sr-only">Close menu</span>
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.5"
+                      data-slot="icon"
+                      aria-hidden="true"
+                      class="size-6"
+                    >
+                      <path
+                        d="M6 18 18 6M6 6l12 12"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </button>
+                </div>
+                <div class="mt-6 flow-root">
+                  <div class="-my-6 divide-y divide-gray-500/10">
+                    <div class="space-y-2 py-6">
+                      <a
+                        href="#"
+                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50"
+                        >About</a
+                      >
+                      <a
+                        href="#"
+                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50"
+                        >Admissions</a
+                      >
+                      <a
+                        href="#"
+                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50"
+                        >Programs</a
+                      >
+                      <a
+                        href="#"
+                        class="-mx-3 block rounded-lg px-3 py-2 text-base/7 font-semibold text-gray-900 hover:bg-gray-50"
+                        >Contact</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </el-dialog-panel>
+            </div>
+          </dialog>
+        </el-dialog>
+      </header>
+
+      <div class="relative isolate px-6 pt-14 lg:px-8">
+        <img
+          src="/bg1.jpg"
+          alt=""
+          class="absolute inset-0 -z-10 size-full object-cover"
+        />
+        <div class="absolute inset-0 -z-10 bg-black/80"></div>
+        <div
+          aria-hidden="true"
+          class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80"
+        >
+          <div
+            class="relative left-[calc(50%-11rem)] aspect-1155/678 w-144.5 -translate-x-1/2 rotate-30 bg-linear-to-tr from-[#5eead4] to-[#06b6d4] opacity-30 sm:left-[calc(50%-30rem)] sm:w-288.75"
+          ></div>
+        </div>
+        <div class="mx-auto max-w-2xl py-32 sm:py-48 lg:py-48">
+          <div class="hidden sm:mb-8 sm:flex sm:justify-center">
+            <div
+              class="relative rounded-full px-3 py-1 text-sm/6 text-gray-300 ring-1 ring-gray-500 hover:ring-white/80"
+            >
+              Now accepting applications for 2025-2026 school year.
+              <a href="#" class="font-semibold text-teal-600"
+                ><span aria-hidden="true" class="absolute inset-0"></span>Apply
+                now <span aria-hidden="true">&rarr;</span></a
+              >
+            </div>
+          </div>
+          <div class="text-center">
+            <h1
+              class="text-5xl font-semibold text-balance text-gray-50 sm:text-6xl"
+            >
+              Empowering Students to Achieve Excellence
+            </h1>
+            <p
+              class="mt-8 text-lg font-medium text-pretty text-gray-300 sm:text-xl/8"
+            >
+              At Greenwood Academy, we nurture curious minds and build confident
+              leaders. Join our vibrant community where every child thrives
+              through innovative learning and personalized attention.
+            </p>
+            <div class="mt-10 flex items-center justify-center gap-x-6">
+              <a
+                href="#"
+                class="rounded-md bg-teal-500 px-3.5 py-2.5 text-sm font-semibold text-gray-800 shadow-xs hover:bg-teal-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500"
+                >Schedule a Tour</a
+              >
+              <a href="#" class="text-sm/6 font-semibold text-gray-300"
+                >View Programs <span aria-hidden="true">→</span></a
+              >
+            </div>
+          </div>
+        </div>
+        <div
+          aria-hidden="true"
+          class="absolute inset-x-0 top-[calc(100%-13rem)] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[calc(100%-30rem)]"
+        >
+          <div
+            style="
+              clip-path: polygon(
+                74.1% 44.1%,
+                100% 61.6%,
+                97.5% 26.9%,
+                85.5% 0.1%,
+                80.7% 2%,
+                72.5% 32.5%,
+                60.2% 62.4%,
+                52.4% 68.1%,
+                47.5% 58.3%,
+                45.2% 34.5%,
+                27.5% 76.7%,
+                0.1% 64.9%,
+                17.9% 100%,
+                27.6% 76.8%,
+                76.1% 97.7%,
+                74.1% 44.1%
+              );
+            "
+            class="relative left-[calc(50%+3rem)] aspect-1155/678 w-144.5 -translate-x-1/2 bg-linear-to-tr from-[#5eead4] to-[#06b6d4] opacity-30 sm:left-[calc(50%+36rem)] sm:w-288.75"
+          ></div>
+        </div>
+      </div>
+    </div>
+    <div class="overflow-hidden bg-gray-50 py-24 sm:py-32">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div
+          class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 sm:gap-y-20 lg:mx-0 lg:max-w-none lg:grid-cols-2"
+        >
+          <div class="lg:pt-4 lg:pr-8">
+            <div class="lg:max-w-lg">
+              <h2 class="text-base/7 font-semibold text-teal-600">
+                Why Choose Us
+              </h2>
+              <p
+                class="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl"
+              >
+                Excellence in Education
+              </p>
+              <p class="mt-6 text-lg/8 text-gray-700">
+                Our comprehensive programs combine academic rigor with character
+                development, preparing students for success in an ever-changing
+                world.
+              </p>
+              <dl
+                class="mt-10 max-w-xl space-y-8 text-base/7 text-gray-600 lg:max-w-none"
+              >
+                <div class="relative pl-9">
+                  <dt class="inline font-semibold text-gray-900">
+                    <svg
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                      data-slot="icon"
+                      aria-hidden="true"
+                      class="absolute top-1 left-1 size-5 text-teal-600"
+                    >
+                      <path
+                        d="M5.5 17a4.5 4.5 0 0 1-1.44-8.765 4.5 4.5 0 0 1 8.302-3.046 3.5 3.5 0 0 1 4.504 4.272A4 4 0 0 1 15 17H5.5Zm3.75-2.75a.75.75 0 0 0 1.5 0V9.66l1.95 2.1a.75.75 0 1 0 1.1-1.02l-3.25-3.5a.75.75 0 0 0-1.1 0l-3.25 3.5a.75.75 0 1 0 1.1 1.02l1.95-2.1v4.59Z"
+                        clip-rule="evenodd"
+                        fill-rule="evenodd"
+                      />
+                    </svg>
+                    Innovative Curriculum.
+                  </dt>
+                  <dd class="inline">
+                    STEM-focused programs, arts integration, and hands-on
+                    learning experiences that inspire creativity and critical
+                    thinking in every student.
+                  </dd>
+                </div>
+                <div class="relative pl-9">
+                  <dt class="inline font-semibold text-gray-900">
+                    <svg
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                      data-slot="icon"
+                      aria-hidden="true"
+                      class="absolute top-1 left-1 size-5 text-teal-600"
+                    >
+                      <path
+                        d="M10 1a4.5 4.5 0 0 0-4.5 4.5V9H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-.5V5.5A4.5 4.5 0 0 0 10 1Zm3 8V5.5a3 3 0 1 0-6 0V9h6Z"
+                        clip-rule="evenodd"
+                        fill-rule="evenodd"
+                      />
+                    </svg>
+                    Safe Environment.
+                  </dt>
+                  <dd class="inline">
+                    State-of-the-art security systems, trained staff, and
+                    comprehensive safety protocols ensure peace of mind for
+                    every family.
+                  </dd>
+                </div>
+                <div class="relative pl-9">
+                  <dt class="inline font-semibold text-gray-900">
+                    <svg
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                      data-slot="icon"
+                      aria-hidden="true"
+                      class="absolute top-1 left-1 size-5 text-teal-600"
+                    >
+                      <path
+                        d="M4.632 3.533A2 2 0 0 1 6.577 2h6.846a2 2 0 0 1 1.945 1.533l1.976 8.234A3.489 3.489 0 0 0 16 11.5H4c-.476 0-.93.095-1.344.267l1.976-8.234Z"
+                      />
+                      <path
+                        d="M4 13a2 2 0 1 0 0 4h12a2 2 0 1 0 0-4H4Zm11.24 2a.75.75 0 0 1 .75-.75H16a.75.75 0 0 1 .75.75v.01a.75.75 0 0 1-.75.75h-.01a.75.75 0 0 1-.75-.75V15Zm-2.25-.75a.75.75 0 0 0-.75.75v.01c0 .414.336.75.75.75H13a.75.75 0 0 0 .75-.75V15a.75.75 0 0 0-.75-.75h-.01Z"
+                        clip-rule="evenodd"
+                        fill-rule="evenodd"
+                      />
+                    </svg>
+                    Expert Teachers.
+                  </dt>
+                  <dd class="inline">
+                    Passionate educators with advanced degrees and years of
+                    experience, dedicated to nurturing each child's unique
+                    potential.
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <img
+            width="2432"
+            height="1442"
+            src="/bg5.jpg"
+            alt="Product screenshot"
+            class="w-3xl max-w-none rounded-xl shadow-xl ring-1 ring-gray-200 sm:w-228 md:-ml-4 lg:-ml-0"
+          />
+        </div>
+      </div>
+    </div>
+    <div class="bg-white py-24 sm:py-32">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <dl
+          class="grid grid-cols-1 gap-x-8 gap-y-16 text-center lg:grid-cols-3"
+        >
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-gray-600">Active Students</dt>
+            <dd
+              class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl"
+            >
+              850+
+            </dd>
+          </div>
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-gray-600">Expert Teachers</dt>
+            <dd
+              class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl"
+            >
+              65
+            </dd>
+          </div>
+          <div class="mx-auto flex max-w-xs flex-col gap-y-4">
+            <dt class="text-base/7 text-gray-600">Activities & Clubs</dt>
+            <dd
+              class="order-first text-3xl font-semibold tracking-tight text-gray-900 sm:text-5xl"
+            >
+              40+
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+    <div class="bg-gray-50 py-24 sm:py-32">
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl lg:text-center">
+          <h2 class="text-base/7 font-semibold text-teal-600">Our Programs</h2>
+          <p
+            class="mt-2 text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl lg:text-balance"
+          >
+            Comprehensive Learning Experience
+          </p>
+          <p class="mt-6 text-lg/8 text-gray-700">
+            From early childhood through high school, we offer diverse programs
+            designed to challenge, engage, and inspire students at every stage
+            of their educational journey.
+          </p>
+        </div>
+        <div class="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mt-24 lg:max-w-4xl">
+          <dl
+            class="grid max-w-xl grid-cols-1 gap-x-8 gap-y-10 lg:max-w-none lg:grid-cols-2 lg:gap-y-16"
+          >
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div
+                  class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-teal-500"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    data-slot="icon"
+                    aria-hidden="true"
+                    class="size-6 text-gray-900"
+                  >
+                    <path
+                      d="M12 16.5V9.75m0 0 3 3m-3-3-3 3M6.75 19.5a4.5 4.5 0 0 1-1.41-8.775 5.25 5.25 0 0 1 10.233-2.33 3 3 0 0 1 3.758 3.848A3.752 3.752 0 0 1 18 19.5H6.75Z"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                Sports Programs
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Championship-level athletics including soccer, basketball,
+                swimming, and track. Building teamwork and physical fitness
+                through competitive and recreational sports.
+              </dd>
+            </div>
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div
+                  class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-teal-500"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    data-slot="icon"
+                    aria-hidden="true"
+                    class="size-6 text-gray-900"
+                  >
+                    <path
+                      d="M12 16.5V9.75m0 0 3 3m-3-3-3 3M6.75 19.5a4.5 4.5 0 0 1-1.41-8.775 5.25 5.25 0 0 1 10.233-2.33 3 3 0 0 1 3.758 3.848A3.752 3.752 0 0 1 18 19.5H6.75Z"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                Arts & Music
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Creative expression through visual arts, theater, choir, and
+                instrumental music. State-of-the-art studios and performance
+                spaces for budding artists.
+              </dd>
+            </div>
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div
+                  class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-teal-500"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    data-slot="icon"
+                    aria-hidden="true"
+                    class="size-6 text-gray-900"
+                  >
+                    <path
+                      d="M12 16.5V9.75m0 0 3 3m-3-3-3 3M6.75 19.5a4.5 4.5 0 0 1-1.41-8.775 5.25 5.25 0 0 1 10.233-2.33 3 3 0 0 1 3.758 3.848A3.752 3.752 0 0 1 18 19.5H6.75Z"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                STEM Excellence
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Advanced science labs, robotics club, coding classes, and maker
+                spaces. Preparing students for careers in technology and
+                innovation.
+              </dd>
+            </div>
+            <div class="relative pl-16">
+              <dt class="text-base/7 font-semibold text-gray-900">
+                <div
+                  class="absolute top-0 left-0 flex size-10 items-center justify-center rounded-lg bg-teal-500"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    data-slot="icon"
+                    aria-hidden="true"
+                    class="size-6 text-gray-900"
+                  >
+                    <path
+                      d="M7.864 4.243A7.5 7.5 0 0 1 19.5 10.5c0 2.92-.556 5.709-1.568 8.268M5.742 6.364A7.465 7.465 0 0 0 4.5 10.5a7.464 7.464 0 0 1-1.15 3.993m1.989 3.559A11.209 11.209 0 0 0 8.25 10.5a3.75 3.75 0 1 1 7.5 0c0 .527-.021 1.049-.064 1.565M12 10.5a14.94 14.94 0 0 1-3.6 9.75m6.633-4.596a18.666 18.666 0 0 1-2.485 5.33"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                After School Care
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Extended day programs with homework help, enrichment activities,
+                and safe supervision. Flexible scheduling to support working
+                families.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <div class="bg-white py-24 sm:py-32">
+      <div class="mx-auto max-w-2xl px-6 lg:max-w-7xl lg:px-8">
+        <h2 class="text-center text-base/7 font-semibold text-teal-600">
+          Modern Facilities
+        </h2>
+        <p
+          class="mx-auto mt-2 max-w-lg text-center text-4xl font-semibold tracking-tight text-balance text-gray-900 sm:text-5xl"
+        >
+          Campus Designed for Learning
+        </p>
+        <div class="mt-10 grid gap-4 sm:mt-16 lg:grid-cols-3">
+          <div class="relative">
+            <div
+              class="absolute inset-px rounded-lg bg-white lg:rounded-l-4xl"
+            ></div>
+            <div
+              class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] lg:rounded-l-[calc(2rem+1px)]"
+            >
+              <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+                <p
+                  class="mt-2 text-lg font-medium tracking-tight text-gray-900 max-lg:text-center"
+                >
+                  Classic Methods
+                </p>
+                <p
+                  class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center"
+                >
+                  Interactive technology in every classroom with smart boards,
+                  tablets, and digital learning resources for engaging
+                  education.
+                </p>
+              </div>
+              <div
+                class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm"
+              >
+                <div
+                  class="absolute inset-x-10 top-10 bottom-0 overflow-hidden rounded-t-[12cqw] border-x-[3cqw] border-t-[3cqw] border-gray-300 bg-white outline outline-gray-200"
+                >
+                  <img
+                    src="/public/desk.jpg"
+                    alt=""
+                    class="size-full object-cover object-top"
+                  />
+                </div>
+              </div>
+            </div>
+            <div
+              class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-gray-200 lg:rounded-l-4xl"
+            ></div>
+          </div>
+          <div class="relative">
+            <div class="absolute inset-px rounded-lg bg-white"></div>
+            <div
+              class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)]"
+            >
+              <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+                <p
+                  class="mt-2 text-lg font-medium tracking-tight text-gray-900 max-lg:text-center"
+                >
+                  Real-Time Updates
+                </p>
+                <p
+                  class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center"
+                >
+                  Interactive technology in every classroom with smart boards,
+                  tablets, and digital learning resources for engaging
+                  education.
+                </p>
+              </div>
+              <div
+                class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm"
+              >
+                <div
+                  class="absolute inset-x-10 top-10 bottom-0 overflow-hidden rounded-t-[12cqw] border-x-[3cqw] border-t-[3cqw] border-gray-300 bg-white outline outline-gray-200"
+                >
+                  <img
+                    src="/public/dashbaord.jpg"
+                    alt=""
+                    class="size-full object-cover object-top"
+                  />
+                </div>
+              </div>
+            </div>
+            <div
+              class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-gray-200"
+            ></div>
+          </div>
+          <div class="relative">
+            <div
+              class="absolute inset-px rounded-lg bg-white max-lg:rounded-b-4xl lg:rounded-r-4xl"
+            ></div>
+            <div
+              class="relative flex h-full flex-col overflow-hidden rounded-[calc(var(--radius-lg)+1px)] max-lg:rounded-b-[calc(2rem+1px)] lg:rounded-r-[calc(2rem+1px)]"
+            >
+              <div class="px-8 pt-8 pb-3 sm:px-10 sm:pt-10 sm:pb-0">
+                <p
+                  class="mt-2 text-lg font-medium tracking-tight text-gray-900 max-lg:text-center"
+                >
+                  Smart Classrooms
+                </p>
+                <p
+                  class="mt-2 max-w-lg text-sm/6 text-gray-600 max-lg:text-center"
+                >
+                  Interactive technology in every classroom with smart boards,
+                  tablets, and digital learning resources for engaging
+                  education.
+                </p>
+              </div>
+              <div
+                class="@container relative min-h-120 w-full grow max-lg:mx-auto max-lg:max-w-sm"
+              >
+                <div
+                  class="absolute inset-x-10 top-10 bottom-0 overflow-hidden rounded-t-[12cqw] border-x-[3cqw] border-t-[3cqw] border-gray-300 bg-white outline outline-gray-200"
+                >
+                  <img
+                    src="/public/bg4.jpg"
+                    alt=""
+                    class="size-full object-cover object-top"
+                  />
+                </div>
+              </div>
+            </div>
+            <div
+              class="pointer-events-none absolute inset-px rounded-lg shadow-sm outline outline-gray-200 max-lg:rounded-b-4xl lg:rounded-r-4xl"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="relative isolate overflow-hidden bg-black/90 py-24 sm:py-32">
+      <img
+        src="/bg7.jpg"
+        alt=""
+        class="absolute inset-0 -z-10 size-full object-cover object-right md:object-center opacity-30"
+      />
+      <div
+        aria-hidden="true"
+        class="hidden sm:absolute sm:-top-10 sm:right-1/2 sm:-z-10 sm:mr-10 sm:block sm:transform-gpu sm:blur-3xl"
+      ></div>
+      <div
+        aria-hidden="true"
+        class="absolute -top-52 left-1/2 -z-10 -translate-x-1/2 transform-gpu blur-3xl sm:-top-112 sm:ml-16 sm:translate-x-0"
+      ></div>
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div class="mx-auto max-w-2xl lg:mx-0">
+          <h2
+            class="text-5xl font-semibold tracking-tight text-gray-100 sm:text-7xl"
+          >
+            Join Our Community
+          </h2>
+          <p
+            class="mt-8 text-lg font-medium text-pretty text-gray-400 sm:text-xl/8"
+          >
+            Discover how Greenwood Academy can be the perfect fit for your
+            child. Schedule a tour, meet our dedicated teachers, and experience
+            our vibrant learning community firsthand.
+          </p>
+        </div>
+        <div class="mx-auto mt-10 max-w-2xl lg:mx-0 lg:max-w-none">
+          <div
+            class="grid grid-cols-1 gap-x-8 gap-y-6 text-base/7 font-semibold text-gray-300 sm:grid-cols-2 md:flex lg:gap-x-10"
+          >
+            <a href="#"
+              >Schedule a Tour <span aria-hidden="true">&rarr;</span></a
+            >
+            <a href="#"
+              >Admission Process <span aria-hidden="true">&rarr;</span></a
+            >
+            <a href="#"
+              >Tuition & Fees <span aria-hidden="true">&rarr;</span></a
+            >
+            <a href="#"
+              >Meet Our Faculty <span aria-hidden="true">&rarr;</span></a
+            >
+          </div>
+          <dl
+            class="mt-16 grid grid-cols-1 gap-8 sm:mt-20 sm:grid-cols-2 lg:grid-cols-4"
+          >
+            <div class="flex flex-col-reverse gap-1">
+              <dt class="text-base/7 text-gray-300">Student-Teacher Ratio</dt>
+              <dd class="text-4xl font-semibold tracking-tight text-gray-200">
+                12:1
+              </dd>
+            </div>
+            <div class="flex flex-col-reverse gap-1">
+              <dt class="text-base/7 text-gray-300">College Acceptance</dt>
+              <dd class="text-4xl font-semibold tracking-tight text-gray-200">
+                98%
+              </dd>
+            </div>
+            <div class="flex flex-col-reverse gap-1">
+              <dt class="text-base/7 text-gray-300">Years of Excellence</dt>
+              <dd class="text-4xl font-semibold tracking-tight text-gray-200">
+                25+
+              </dd>
+            </div>
+            <div class="flex flex-col-reverse gap-1">
+              <dt class="text-base/7 text-gray-300">Average Class Size</dt>
+              <dd class="text-4xl font-semibold tracking-tight text-gray-200">
+                18
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+    <div
+      class="relative isolate overflow-hidden bg-gray-50 py-16 sm:py-24 lg:py-32"
+    >
+      <div class="mx-auto max-w-7xl px-6 lg:px-8">
+        <div
+          class="mx-auto grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 lg:max-w-none lg:grid-cols-2"
+        >
+          <div class="max-w-xl lg:max-w-lg">
+            <h2 class="text-4xl font-semibold tracking-tight text-gray-900">
+              Stay Connected
+            </h2>
+            <p class="mt-4 text-lg text-gray-700">
+              Get the latest news, event updates, and educational insights from
+              Greenwood Academy. Join our community newsletter today.
+            </p>
+            <div class="mt-6 flex max-w-md gap-x-4">
+              <label for="email-address" class="sr-only">Email address</label>
+              <input
+                id="email-address"
+                type="email"
+                name="email"
+                required
+                placeholder="Enter your email"
+                autocomplete="email"
+                class="min-w-0 flex-auto rounded-md bg-gray-100 px-3.5 py-2 text-base text-gray-900 outline-1 -outline-offset-1 outline-gray-200 placeholder:text-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-teal-500 sm:text-sm/6"
+              />
+              <button
+                type="submit"
+                class="flex-none rounded-md bg-teal-500 px-3.5 py-2.5 text-sm font-semibold text-gray-900 shadow-xs hover:bg-teal-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-teal-500"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+          <dl class="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:pt-2">
+            <div class="flex flex-col items-start">
+              <div class="rounded-md bg-gray-100 p-2 ring-1 ring-gray-200">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  data-slot="icon"
+                  aria-hidden="true"
+                  class="size-6 text-gray-900"
+                >
+                  <path
+                    d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 0 1 2.25-2.25h13.5A2.25 2.25 0 0 1 21 7.5v11.25m-18 0A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75m-18 0v-7.5A2.25 2.25 0 0 1 5.25 9h13.5A2.25 2.25 0 0 1 21 11.25v7.5m-9-6h.008v.008H12v-.008ZM12 15h.008v.008H12V15Zm0 2.25h.008v.008H12v-.008ZM9.75 15h.008v.008H9.75V15Zm0 2.25h.008v.008H9.75v-.008ZM7.5 15h.008v.008H7.5V15Zm0 2.25h.008v.008H7.5v-.008Zm6.75-4.5h.008v.008h-.008v-.008Zm0 2.25h.008v.008h-.008V15Zm0 2.25h.008v.008h-.008v-.008Zm2.25-4.5h.008v.008H16.5v-.008Zm0 2.25h.008v.008H16.5V15Z"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <dt class="mt-4 text-base font-semibold text-gray-900">
+                Weekly articles
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Non laboris consequat cupidatat laborum magna. Eiusmod non irure
+                cupidatat duis commodo amet.
+              </dd>
+            </div>
+            <div class="flex flex-col items-start">
+              <div class="rounded-md bg-gray-100 p-2 ring-1 ring-gray-200">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  data-slot="icon"
+                  aria-hidden="true"
+                  class="size-6 text-gray-900"
+                >
+                  <path
+                    d="M10.05 4.575a1.575 1.575 0 1 0-3.15 0v3m3.15-3v-1.5a1.575 1.575 0 0 1 3.15 0v1.5m-3.15 0 .075 5.925m3.075.75V4.575m0 0a1.575 1.575 0 0 1 3.15 0V15M6.9 7.575a1.575 1.575 0 1 0-3.15 0v8.175a6.75 6.75 0 0 0 6.75 6.75h2.018a5.25 5.25 0 0 0 3.712-1.538l1.732-1.732a5.25 5.25 0 0 0 1.538-3.712l.003-2.024a.668.668 0 0 1 .198-.471 1.575 1.575 0 1 0-2.228-2.228 3.818 3.818 0 0 0-1.12 2.687M6.9 7.575V12m6.27 4.318A4.49 4.49 0 0 1 16.35 15m.002 0h-.002"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <dt class="mt-4 text-base font-semibold text-gray-900">
+                No spam
+              </dt>
+              <dd class="mt-2 text-base/7 text-gray-600">
+                Officia excepteur ullamco ut sint duis proident non adipisicing.
+                Voluptate incididunt anim.
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+      <div
+        aria-hidden="true"
+        class="absolute top-0 left-1/2 -z-10 -translate-x-1/2 blur-3xl xl:-top-6"
+      >
+        <div
+          style="
+            clip-path: polygon(
+              74.1% 44.1%,
+              100% 61.6%,
+              97.5% 26.9%,
+              85.5% 0.1%,
+              80.7% 2%,
+              72.5% 32.5%,
+              60.2% 62.4%,
+              52.4% 68.1%,
+              47.5% 58.3%,
+              45.2% 34.5%,
+              27.5% 76.7%,
+              0.1% 64.9%,
+              17.9% 100%,
+              27.6% 76.8%,
+              76.1% 97.7%,
+              74.1% 44.1%
+            );
+          "
+          class="aspect-1155/678 w-288.75 bg-linear-to-tr from-[#5eead4] to-[#06b6d4] opacity-30"
+        ></div>
+      </div>
+    </div>
   </body>
 </html>
